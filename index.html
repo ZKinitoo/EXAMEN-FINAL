@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Índice Principal - Wireframes HCI / UX Salud Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.2);
+      color: #60a5fa;
+      border: 1px solid rgba(96, 165, 250, 0.4);
+      padding: 6px 14px;
+      border-radius: 99px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #60a5fa;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+    }
+
+    .seg1-icon { background: rgba(37, 99, 235, 0.2); color: #60a5fa; }
+    .seg2-icon { background: rgba(45, 106, 79, 0.3); color: #6ee7b7; }
+    .seg3-icon { background: rgba(250, 204, 21, 0.2); color: #facc15; }
+
+    .segment-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #94a3b8;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .card h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .card ul {
+      list-style: none;
+      color: #cbd5e1;
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .card ul li::before {
+      content: "✓ ";
+      color: #38bdf8;
+      font-weight: 700;
+    }
+
+    .btn-open {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-open:hover {
+      opacity: 0.9;
+    }
+
+    .btn-seg1 { background: #2563eb; color: #ffffff; }
+    .btn-seg2 { background: #2d6a4f; color: #ffffff; }
+    .btn-seg3 { background: #facc15; color: #090d16; }
+
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.85rem;
+      margin-top: 48px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">HCI / UX Design · Prototipos de Alta Fidelidad</span>
+      <h1>Plataforma de Salud Digital Centrada en el Usuario</h1>
+      <p>Selecciona un segmento objetivo para interactuar con su wireframe de alta fidelidad diseñado bajo heurísticas de usabilidad y accesibilidad.</p>
+    </header>
+
+    <main class="cards-grid">
+      <!-- Tarjeta Segmento 1 -->
+      <article class="card">
+        <div>
+          <div class="card-icon seg1-icon">⚡</div>
+          <div class="segment-label">Segmento Objetivo 1</div>
+          <h2>Prioridad en Gestión del Tiempo</h2>
+          <ul>
+            <li>Reserva de citas médicas digitales en 1 clic.</li>
+            <li>Modelo predictivo de ruta más cercana y económica.</li>
+            <li>Planificador inteligente sincronizado con agenda.</li>
+          </ul>
+        </div>
+        <a href="./segmento-1-gestion-tiempo/index.html" class="btn-open btn-seg1">
+          Abrir Wireframe 1 ➔
+        </a>
+      </article>
+
+      <!-- Tarjeta Segmento 2 -->
+      <article class="card">
+        <div>
+          <div class="card-icon seg2-icon">🗂️</div>
+          <div class="segment-label">Segmento Objetivo 2</div>
+          <h2>Guía Simple y Claridad en Trámites</h2>
+          <ul>
+            <li>Documentos e información de citas en formato digital simple.</li>
+            <li>Diseño amigable con lenguaje cotidiano sin tecnicismos.</li>
+            <li>Seguimiento visual paso a paso del estado del trámite.</li>
+          </ul>
+        </div>
+        <a href="./segmento-2-guia-tramites/index.html" class="btn-open btn-seg2">
+          Abrir Wireframe 2 ➔
+        </a>
+      </article>
+
+      <!-- Tarjeta Segmento 3 -->
+      <article class="card">
+        <div>
+          <div class="card-icon seg3-icon">🩺</div>
+          <div class="segment-label">Segmento Objetivo 3</div>
+          <h2>Dificultades de Lectura y/o Audición</h2>
+          <ul>
+            <li>Atajos escritos de un toque sin necesidad de redactar.</li>
+            <li>Chat de voz interactivo con estado visual claro.</li>
+            <li>Mensajes grandes, breves y de alto contraste (WCAG AAA).</li>
+          </ul>
+        </div>
+        <a href="./segmento-3-accesibilidad-comunicacion/index.html" class="btn-open btn-seg3">
+          Abrir Wireframe 3 ➔
+        </a>
+      </article>
+    </main>
+
+    <footer>
+      Desarrollado para GitHub Pages · Arquitectura modular (HTML + CSS + JS por segmento)
+    </footer>
+  </div>
+</body>
+</html>
